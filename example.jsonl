@@ -1,0 +1,5 @@
+{"task":"FPB","id":"a1","target":"positive","prediction":"Positive"}
+{"task":"FiQASA","id":"b1","target":"negative","prediction":"negative"}
+{"task":"SM-BigData","id":"c1","target":"rise","prediction":"up"}
+{"task":"SM-BigData","id":"c2","target":"fall","prediction":"rise"}
+{"task":"SM-CIKM","id":"d1","target":"down","prediction":"uncertain"}
